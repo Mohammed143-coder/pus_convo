@@ -1,0 +1,86 @@
+{
+  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/pus-convo/postcss.config.mjs": {
+    "mtime": 1780145682.0421185,
+    "hash": "c56b5f3c12f777a86e2513f45daab56a"
+  },
+  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/pus-convo/next.config.mjs": {
+    "mtime": 1779949098.9556997,
+    "hash": "0519c98dd68441feb1b36ab45c5e5d12"
+  },
+  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/pus-convo/next-env.d.ts": {
+    "mtime": 1779948972.6222873,
+    "hash": "b5ed9dd8b4c5ba8e5ab8e6a379c15838"
+  },
+  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/pus-convo/tailwind.config.ts": {
+    "mtime": 1779948972.6237025,
+    "hash": "56905d2463187f39b5b23e0831120ab9"
+  },
+  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/pus-convo/capacitor.config.ts": {
+    "mtime": 1779949375.645584,
+    "hash": "74d65751e4d677ff233b48dfec9de006"
+  },
+  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/pus-convo/app/layout.tsx": {
+    "mtime": 1779954200.554786,
+    "hash": "120aff34dac2044fcddfbf78f482962f"
+  },
+  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/pus-convo/app/page.tsx": {
+    "mtime": 1780149446.2523916,
+    "hash": "0ffe1d9a235d13cae1d7c1216175e059"
+  },
+  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/pus-convo/components/DropZone.tsx": {
+    "mtime": 1779949443.8562987,
+    "hash": "6ec3317d2c3c03e92694659791b06ac6"
+  },
+  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/pus-convo/components/ExportBar.tsx": {
+    "mtime": 1779949484.4515822,
+    "hash": "8010a1823e2bfb95f8c9cc339c8194a2"
+  },
+  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/pus-convo/components/LineItemsTable.tsx": {
+    "mtime": 1780145350.8336952,
+    "hash": "8b73c8ece34f73218032faefebe45833"
+  },
+  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/pus-convo/components/OfflineBanner.tsx": {
+    "mtime": 1779949444.1597283,
+    "hash": "ffefd12964107a6ddd1ce5a326a25f2b"
+  },
+  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/pus-convo/components/InvoiceEditTable.tsx": {
+    "mtime": 1780145341.050124,
+    "hash": "52f6633b107c1ecb84d9beca986bfd1d"
+  },
+  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/pus-convo/components/OcrProgress.tsx": {
+    "mtime": 1779949443.8622675,
+    "hash": "0bbe073e3b10b0e9b731a47612ba7cbb"
+  },
+  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/pus-convo/components/InvoicePreview.tsx": {
+    "mtime": 1779951566.7290616,
+    "hash": "a27da2c6326d6ca3ad53bfe414291203"
+  },
+  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/pus-convo/components/FinalOutputGrid.tsx": {
+    "mtime": 1780149426.8745902,
+    "hash": "d8d903dded8ddc2cdcbb2d3e0fe8f8b2"
+  },
+  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/pus-convo/public/workbox-f1770938.js": {
+    "mtime": 1780145366.998082,
+    "hash": "80e63d1bc987fbb9f079f9d6a8c9a60e"
+  },
+  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/pus-convo/public/sw.js": {
+    "mtime": 1780145366.998078,
+    "hash": "909f6bb64508d84e6dfd8fc298531043"
+  },
+  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/pus-convo/lib/invoiceParser.ts": {
+    "mtime": 1780149411.448767,
+    "hash": "f476d4e601296f2580c9256f2132159a"
+  },
+  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/pus-convo/lib/exportHelper.ts": {
+    "mtime": 1780149416.5039613,
+    "hash": "d6b8252b518dcb661dae342695036a01"
+  },
+  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/pus-convo/lib/ocrProcessor.ts": {
+    "mtime": 1779954200.351893,
+    "hash": "3e78187536448f59a75af1f50050aa70"
+  },
+  "/Users/mohammed/Documents/Coder-junaith/CoderzWeb/Websites/clients_websites/pus-convo/README.md": {
+    "mtime": 1779948972.6222875,
+    "hash": "f15aaa42d5d299d091b1171097ea56ad"
+  }
+}

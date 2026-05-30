@@ -1,0 +1,3775 @@
+{
+  "directed": false,
+  "multigraph": false,
+  "graph": {},
+  "nodes": [
+    {
+      "label": "postcss.config.mjs",
+      "file_type": "code",
+      "source_file": "postcss.config.mjs",
+      "source_location": "L1",
+      "id": "postcss_config_mjs",
+      "community": 14,
+      "norm_label": "postcss.config.mjs"
+    },
+    {
+      "label": "next.config.mjs",
+      "file_type": "code",
+      "source_file": "next.config.mjs",
+      "source_location": "L1",
+      "id": "next_config_mjs",
+      "community": 15,
+      "norm_label": "next.config.mjs"
+    },
+    {
+      "label": "next-env.d.ts",
+      "file_type": "code",
+      "source_file": "next-env.d.ts",
+      "source_location": "L1",
+      "id": "next_env_d_ts",
+      "community": 16,
+      "norm_label": "next-env.d.ts"
+    },
+    {
+      "label": "tailwind.config.ts",
+      "file_type": "code",
+      "source_file": "tailwind.config.ts",
+      "source_location": "L1",
+      "id": "tailwind_config_ts",
+      "community": 17,
+      "norm_label": "tailwind.config.ts"
+    },
+    {
+      "label": "capacitor.config.ts",
+      "file_type": "code",
+      "source_file": "capacitor.config.ts",
+      "source_location": "L1",
+      "id": "capacitor_config_ts",
+      "community": 18,
+      "norm_label": "capacitor.config.ts"
+    },
+    {
+      "label": "layout.tsx",
+      "file_type": "code",
+      "source_file": "app/layout.tsx",
+      "source_location": "L1",
+      "id": "app_layout_tsx",
+      "community": 9,
+      "norm_label": "layout.tsx"
+    },
+    {
+      "label": "RootLayout()",
+      "file_type": "code",
+      "source_file": "app/layout.tsx",
+      "source_location": "L23",
+      "id": "app_layout_rootlayout",
+      "community": 9,
+      "norm_label": "rootlayout()"
+    },
+    {
+      "label": "page.tsx",
+      "file_type": "code",
+      "source_file": "app/page.tsx",
+      "source_location": "L1",
+      "id": "app_page_tsx",
+      "community": 3,
+      "norm_label": "page.tsx"
+    },
+    {
+      "label": "flattenInvoiceData()",
+      "file_type": "code",
+      "source_file": "app/page.tsx",
+      "source_location": "L35",
+      "id": "app_page_flatteninvoicedata",
+      "community": 3,
+      "norm_label": "flatteninvoicedata()"
+    },
+    {
+      "label": "handleKeyDown()",
+      "file_type": "code",
+      "source_file": "app/page.tsx",
+      "source_location": "L91",
+      "id": "app_page_handlekeydown",
+      "community": 3,
+      "norm_label": "handlekeydown()"
+    },
+    {
+      "label": "handleFileSelect()",
+      "file_type": "code",
+      "source_file": "app/page.tsx",
+      "source_location": "L104",
+      "id": "app_page_handlefileselect",
+      "community": 3,
+      "norm_label": "handlefileselect()"
+    },
+    {
+      "label": "handleExport()",
+      "file_type": "code",
+      "source_file": "app/page.tsx",
+      "source_location": "L134",
+      "id": "app_page_handleexport",
+      "community": 3,
+      "norm_label": "handleexport()"
+    },
+    {
+      "label": "handleReset()",
+      "file_type": "code",
+      "source_file": "app/page.tsx",
+      "source_location": "L144",
+      "id": "app_page_handlereset",
+      "community": 3,
+      "norm_label": "handlereset()"
+    },
+    {
+      "label": "clearAll()",
+      "file_type": "code",
+      "source_file": "app/page.tsx",
+      "source_location": "L151",
+      "id": "app_page_clearall",
+      "community": 3,
+      "norm_label": "clearall()"
+    },
+    {
+      "label": "DropZone.tsx",
+      "file_type": "code",
+      "source_file": "components/DropZone.tsx",
+      "source_location": "L1",
+      "id": "components_dropzone_tsx",
+      "community": 1,
+      "norm_label": "dropzone.tsx"
+    },
+    {
+      "label": "handleCameraScan()",
+      "file_type": "code",
+      "source_file": "components/DropZone.tsx",
+      "source_location": "L37",
+      "id": "components_dropzone_handlecamerascan",
+      "community": 1,
+      "norm_label": "handlecamerascan()"
+    },
+    {
+      "label": "ExportBar.tsx",
+      "file_type": "code",
+      "source_file": "components/ExportBar.tsx",
+      "source_location": "L1",
+      "id": "components_exportbar_tsx",
+      "community": 10,
+      "norm_label": "exportbar.tsx"
+    },
+    {
+      "label": "ExportBar()",
+      "file_type": "code",
+      "source_file": "components/ExportBar.tsx",
+      "source_location": "L11",
+      "id": "components_exportbar_exportbar",
+      "community": 10,
+      "norm_label": "exportbar()"
+    },
+    {
+      "label": "LineItemsTable.tsx",
+      "file_type": "code",
+      "source_file": "components/LineItemsTable.tsx",
+      "source_location": "L1",
+      "id": "components_lineitemstable_tsx",
+      "community": 7,
+      "norm_label": "lineitemstable.tsx"
+    },
+    {
+      "label": "updateData()",
+      "file_type": "code",
+      "source_file": "components/LineItemsTable.tsx",
+      "source_location": "L20",
+      "id": "components_lineitemstable_updatedata",
+      "community": 7,
+      "norm_label": "updatedata()"
+    },
+    {
+      "label": "addRow()",
+      "file_type": "code",
+      "source_file": "components/LineItemsTable.tsx",
+      "source_location": "L30",
+      "id": "components_lineitemstable_addrow",
+      "community": 7,
+      "norm_label": "addrow()"
+    },
+    {
+      "label": "deleteRow()",
+      "file_type": "code",
+      "source_file": "components/LineItemsTable.tsx",
+      "source_location": "L36",
+      "id": "components_lineitemstable_deleterow",
+      "community": 7,
+      "norm_label": "deleterow()"
+    },
+    {
+      "label": "OfflineBanner.tsx",
+      "file_type": "code",
+      "source_file": "components/OfflineBanner.tsx",
+      "source_location": "L1",
+      "id": "components_offlinebanner_tsx",
+      "community": 11,
+      "norm_label": "offlinebanner.tsx"
+    },
+    {
+      "label": "OfflineBanner()",
+      "file_type": "code",
+      "source_file": "components/OfflineBanner.tsx",
+      "source_location": "L4",
+      "id": "components_offlinebanner_offlinebanner",
+      "community": 11,
+      "norm_label": "offlinebanner()"
+    },
+    {
+      "label": "InvoiceEditTable.tsx",
+      "file_type": "code",
+      "source_file": "components/InvoiceEditTable.tsx",
+      "source_location": "L1",
+      "id": "components_invoiceedittable_tsx",
+      "community": 12,
+      "norm_label": "invoiceedittable.tsx"
+    },
+    {
+      "label": "updateField()",
+      "file_type": "code",
+      "source_file": "components/InvoiceEditTable.tsx",
+      "source_location": "L50",
+      "id": "components_invoiceedittable_updatefield",
+      "community": 12,
+      "norm_label": "updatefield()"
+    },
+    {
+      "label": "OcrProgress.tsx",
+      "file_type": "code",
+      "source_file": "components/OcrProgress.tsx",
+      "source_location": "L1",
+      "id": "components_ocrprogress_tsx",
+      "community": 13,
+      "norm_label": "ocrprogress.tsx"
+    },
+    {
+      "label": "OcrProgress()",
+      "file_type": "code",
+      "source_file": "components/OcrProgress.tsx",
+      "source_location": "L8",
+      "id": "components_ocrprogress_ocrprogress",
+      "community": 13,
+      "norm_label": "ocrprogress()"
+    },
+    {
+      "label": "InvoicePreview.tsx",
+      "file_type": "code",
+      "source_file": "components/InvoicePreview.tsx",
+      "source_location": "L1",
+      "id": "components_invoicepreview_tsx",
+      "community": 19,
+      "norm_label": "invoicepreview.tsx"
+    },
+    {
+      "label": "FinalOutputGrid.tsx",
+      "file_type": "code",
+      "source_file": "components/FinalOutputGrid.tsx",
+      "source_location": "L1",
+      "id": "components_finaloutputgrid_tsx",
+      "community": 6,
+      "norm_label": "finaloutputgrid.tsx"
+    },
+    {
+      "label": "handleCellChange()",
+      "file_type": "code",
+      "source_file": "components/FinalOutputGrid.tsx",
+      "source_location": "L38",
+      "id": "components_finaloutputgrid_handlecellchange",
+      "community": 6,
+      "norm_label": "handlecellchange()"
+    },
+    {
+      "label": "addRow()",
+      "file_type": "code",
+      "source_file": "components/FinalOutputGrid.tsx",
+      "source_location": "L53",
+      "id": "components_finaloutputgrid_addrow",
+      "community": 6,
+      "norm_label": "addrow()"
+    },
+    {
+      "label": "deleteRow()",
+      "file_type": "code",
+      "source_file": "components/FinalOutputGrid.tsx",
+      "source_location": "L66",
+      "id": "components_finaloutputgrid_deleterow",
+      "community": 6,
+      "norm_label": "deleterow()"
+    },
+    {
+      "label": "addColumn()",
+      "file_type": "code",
+      "source_file": "components/FinalOutputGrid.tsx",
+      "source_location": "L80",
+      "id": "components_finaloutputgrid_addcolumn",
+      "community": 6,
+      "norm_label": "addcolumn()"
+    },
+    {
+      "label": "deleteColumn()",
+      "file_type": "code",
+      "source_file": "components/FinalOutputGrid.tsx",
+      "source_location": "L99",
+      "id": "components_finaloutputgrid_deletecolumn",
+      "community": 6,
+      "norm_label": "deletecolumn()"
+    },
+    {
+      "label": "workbox-f1770938.js",
+      "file_type": "code",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "id": "public_workbox_f1770938_js",
+      "community": 0,
+      "norm_label": "workbox-f1770938.js"
+    },
+    {
+      "label": "e()",
+      "file_type": "code",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "id": "public_workbox_f1770938_e",
+      "community": 0,
+      "norm_label": "e()"
+    },
+    {
+      "label": "s",
+      "file_type": "code",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "id": "public_workbox_f1770938_s",
+      "community": 0,
+      "norm_label": "s"
+    },
+    {
+      "label": ".constructor()",
+      "file_type": "code",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "id": "public_workbox_f1770938_s_constructor",
+      "community": 0,
+      "norm_label": ".constructor()"
+    },
+    {
+      "label": "n()",
+      "file_type": "code",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "id": "public_workbox_f1770938_n",
+      "community": 0,
+      "norm_label": "n()"
+    },
+    {
+      "label": "r",
+      "file_type": "code",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "id": "public_workbox_f1770938_r",
+      "community": 5,
+      "norm_label": "r"
+    },
+    {
+      "label": ".constructor()",
+      "file_type": "code",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "id": "public_workbox_f1770938_r_constructor",
+      "community": 5,
+      "norm_label": ".constructor()"
+    },
+    {
+      "label": ".setCatchHandler()",
+      "file_type": "code",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "id": "public_workbox_f1770938_r_setcatchhandler",
+      "community": 5,
+      "norm_label": ".setcatchhandler()"
+    },
+    {
+      "label": "i",
+      "file_type": "code",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "id": "public_workbox_f1770938_i",
+      "community": 0,
+      "norm_label": "i"
+    },
+    {
+      "label": ".constructor()",
+      "file_type": "code",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "id": "public_workbox_f1770938_i_constructor",
+      "community": 0,
+      "norm_label": ".constructor()"
+    },
+    {
+      "label": "a",
+      "file_type": "code",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "id": "public_workbox_f1770938_a",
+      "community": 2,
+      "norm_label": "a"
+    },
+    {
+      "label": ".constructor()",
+      "file_type": "code",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "id": "public_workbox_f1770938_a_constructor",
+      "community": 2,
+      "norm_label": ".constructor()"
+    },
+    {
+      "label": ".routes()",
+      "file_type": "code",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "id": "public_workbox_f1770938_a_routes",
+      "community": 2,
+      "norm_label": ".routes()"
+    },
+    {
+      "label": ".addFetchListener()",
+      "file_type": "code",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "id": "public_workbox_f1770938_a_addfetchlistener",
+      "community": 2,
+      "norm_label": ".addfetchlistener()"
+    },
+    {
+      "label": ".addCacheListener()",
+      "file_type": "code",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "id": "public_workbox_f1770938_a_addcachelistener",
+      "community": 2,
+      "norm_label": ".addcachelistener()"
+    },
+    {
+      "label": ".handleRequest()",
+      "file_type": "code",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "id": "public_workbox_f1770938_a_handlerequest",
+      "community": 5,
+      "norm_label": ".handlerequest()"
+    },
+    {
+      "label": ".findMatchingRoute()",
+      "file_type": "code",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "id": "public_workbox_f1770938_a_findmatchingroute",
+      "community": 5,
+      "norm_label": ".findmatchingroute()"
+    },
+    {
+      "label": ".setDefaultHandler()",
+      "file_type": "code",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "id": "public_workbox_f1770938_a_setdefaulthandler",
+      "community": 2,
+      "norm_label": ".setdefaulthandler()"
+    },
+    {
+      "label": ".setCatchHandler()",
+      "file_type": "code",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "id": "public_workbox_f1770938_a_setcatchhandler",
+      "community": 2,
+      "norm_label": ".setcatchhandler()"
+    },
+    {
+      "label": ".registerRoute()",
+      "file_type": "code",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "id": "public_workbox_f1770938_a_registerroute",
+      "community": 2,
+      "norm_label": ".registerroute()"
+    },
+    {
+      "label": ".unregisterRoute()",
+      "file_type": "code",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "id": "public_workbox_f1770938_a_unregisterroute",
+      "community": 2,
+      "norm_label": ".unregisterroute()"
+    },
+    {
+      "label": "c()",
+      "file_type": "code",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "id": "public_workbox_f1770938_c",
+      "community": 2,
+      "norm_label": "c()"
+    },
+    {
+      "label": "h()",
+      "file_type": "code",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "id": "public_workbox_f1770938_h",
+      "community": 2,
+      "norm_label": "h()"
+    },
+    {
+      "label": "f()",
+      "file_type": "code",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "id": "public_workbox_f1770938_f",
+      "community": 0,
+      "norm_label": "f()"
+    },
+    {
+      "label": "w()",
+      "file_type": "code",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "id": "public_workbox_f1770938_w",
+      "community": 0,
+      "norm_label": "w()"
+    },
+    {
+      "label": "d()",
+      "file_type": "code",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "id": "public_workbox_f1770938_d",
+      "community": 0,
+      "norm_label": "d()"
+    },
+    {
+      "label": "p()",
+      "file_type": "code",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "id": "public_workbox_f1770938_p",
+      "community": 0,
+      "norm_label": "p()"
+    },
+    {
+      "label": "y",
+      "file_type": "code",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "id": "public_workbox_f1770938_y",
+      "community": 1,
+      "norm_label": "y"
+    },
+    {
+      "label": ".constructor()",
+      "file_type": "code",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "id": "public_workbox_f1770938_y_constructor",
+      "community": 0,
+      "norm_label": ".constructor()"
+    },
+    {
+      "label": "m()",
+      "file_type": "code",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "id": "public_workbox_f1770938_m",
+      "community": 1,
+      "norm_label": "m()"
+    },
+    {
+      "label": "v",
+      "file_type": "code",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "id": "public_workbox_f1770938_v",
+      "community": 1,
+      "norm_label": "v"
+    },
+    {
+      "label": ".constructor()",
+      "file_type": "code",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "id": "public_workbox_f1770938_v_constructor",
+      "community": 1,
+      "norm_label": ".constructor()"
+    },
+    {
+      "label": ".fetch()",
+      "file_type": "code",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "id": "public_workbox_f1770938_v_fetch",
+      "community": 1,
+      "norm_label": ".fetch()"
+    },
+    {
+      "label": ".fetchAndCachePut()",
+      "file_type": "code",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "id": "public_workbox_f1770938_v_fetchandcacheput",
+      "community": 1,
+      "norm_label": ".fetchandcacheput()"
+    },
+    {
+      "label": ".cacheMatch()",
+      "file_type": "code",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "id": "public_workbox_f1770938_v_cachematch",
+      "community": 1,
+      "norm_label": ".cachematch()"
+    },
+    {
+      "label": ".cachePut()",
+      "file_type": "code",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "id": "public_workbox_f1770938_v_cacheput",
+      "community": 1,
+      "norm_label": ".cacheput()"
+    },
+    {
+      "label": ".getCacheKey()",
+      "file_type": "code",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "id": "public_workbox_f1770938_v_getcachekey",
+      "community": 1,
+      "norm_label": ".getcachekey()"
+    },
+    {
+      "label": ".hasCallback()",
+      "file_type": "code",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "id": "public_workbox_f1770938_v_hascallback",
+      "community": 1,
+      "norm_label": ".hascallback()"
+    },
+    {
+      "label": ".runCallbacks()",
+      "file_type": "code",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "id": "public_workbox_f1770938_v_runcallbacks",
+      "community": 1,
+      "norm_label": ".runcallbacks()"
+    },
+    {
+      "label": ".iterateCallbacks()",
+      "file_type": "code",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "id": "public_workbox_f1770938_v_iteratecallbacks",
+      "community": 1,
+      "norm_label": ".iteratecallbacks()"
+    },
+    {
+      "label": ".waitUntil()",
+      "file_type": "code",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "id": "public_workbox_f1770938_v_waituntil",
+      "community": 1,
+      "norm_label": ".waituntil()"
+    },
+    {
+      "label": ".doneWaiting()",
+      "file_type": "code",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "id": "public_workbox_f1770938_v_donewaiting",
+      "community": 5,
+      "norm_label": ".donewaiting()"
+    },
+    {
+      "label": ".destroy()",
+      "file_type": "code",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "id": "public_workbox_f1770938_v_destroy",
+      "community": 5,
+      "norm_label": ".destroy()"
+    },
+    {
+      "label": ".R()",
+      "file_type": "code",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "id": "public_workbox_f1770938_v_r",
+      "community": 1,
+      "norm_label": ".r()"
+    },
+    {
+      "label": ".handle()",
+      "file_type": "code",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "id": "public_workbox_f1770938_r_handle",
+      "community": 5,
+      "norm_label": ".handle()"
+    },
+    {
+      "label": ".handleAll()",
+      "file_type": "code",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "id": "public_workbox_f1770938_r_handleall",
+      "community": 5,
+      "norm_label": ".handleall()"
+    },
+    {
+      "label": ".q()",
+      "file_type": "code",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "id": "public_workbox_f1770938_r_q",
+      "community": 1,
+      "norm_label": ".q()"
+    },
+    {
+      "label": ".D()",
+      "file_type": "code",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "id": "public_workbox_f1770938_r_d",
+      "community": 5,
+      "norm_label": ".d()"
+    },
+    {
+      "label": "b()",
+      "file_type": "code",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "id": "public_workbox_f1770938_b",
+      "community": 0,
+      "norm_label": "b()"
+    },
+    {
+      "label": "q()",
+      "file_type": "code",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "id": "public_workbox_f1770938_q",
+      "community": 5,
+      "norm_label": "q()"
+    },
+    {
+      "label": "O()",
+      "file_type": "code",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "id": "public_workbox_f1770938_o",
+      "community": 0,
+      "norm_label": "o()"
+    },
+    {
+      "label": "T()",
+      "file_type": "code",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "id": "public_workbox_f1770938_t",
+      "community": 1,
+      "norm_label": "t()"
+    },
+    {
+      "label": "k()",
+      "file_type": "code",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "id": "public_workbox_f1770938_k",
+      "community": 0,
+      "norm_label": "k()"
+    },
+    {
+      "label": "j()",
+      "file_type": "code",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "id": "public_workbox_f1770938_j",
+      "community": 5,
+      "norm_label": "j()"
+    },
+    {
+      "label": ".I()",
+      "file_type": "code",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "id": "public_workbox_f1770938_a_i",
+      "community": 2,
+      "norm_label": ".i()"
+    },
+    {
+      "label": ".C()",
+      "file_type": "code",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "id": "public_workbox_f1770938_a_c",
+      "community": 2,
+      "norm_label": ".c()"
+    },
+    {
+      "label": ".setTimestamp()",
+      "file_type": "code",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "id": "public_workbox_f1770938_a_settimestamp",
+      "community": 2,
+      "norm_label": ".settimestamp()"
+    },
+    {
+      "label": ".getTimestamp()",
+      "file_type": "code",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "id": "public_workbox_f1770938_a_gettimestamp",
+      "community": 2,
+      "norm_label": ".gettimestamp()"
+    },
+    {
+      "label": ".expireEntries()",
+      "file_type": "code",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "id": "public_workbox_f1770938_a_expireentries",
+      "community": 2,
+      "norm_label": ".expireentries()"
+    },
+    {
+      "label": ".N()",
+      "file_type": "code",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "id": "public_workbox_f1770938_a_n",
+      "community": 2,
+      "norm_label": ".n()"
+    },
+    {
+      "label": ".getDb()",
+      "file_type": "code",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "id": "public_workbox_f1770938_a_getdb",
+      "community": 2,
+      "norm_label": ".getdb()"
+    },
+    {
+      "label": ".constructor()",
+      "file_type": "code",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "id": "public_workbox_f1770938_f_constructor",
+      "community": 0,
+      "norm_label": ".constructor()"
+    },
+    {
+      "label": ".expireEntries()",
+      "file_type": "code",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "id": "public_workbox_f1770938_f_expireentries",
+      "community": 0,
+      "norm_label": ".expireentries()"
+    },
+    {
+      "label": ".updateTimestamp()",
+      "file_type": "code",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "id": "public_workbox_f1770938_f_updatetimestamp",
+      "community": 2,
+      "norm_label": ".updatetimestamp()"
+    },
+    {
+      "label": ".isURLExpired()",
+      "file_type": "code",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "id": "public_workbox_f1770938_f_isurlexpired",
+      "community": 2,
+      "norm_label": ".isurlexpired()"
+    },
+    {
+      "label": ".delete()",
+      "file_type": "code",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "id": "public_workbox_f1770938_f_delete",
+      "community": 0,
+      "norm_label": ".delete()"
+    },
+    {
+      "label": "$()",
+      "file_type": "code",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "id": "public_workbox_f1770938",
+      "community": 4,
+      "norm_label": "$()"
+    },
+    {
+      "label": "z()",
+      "file_type": "code",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "id": "public_workbox_f1770938_z",
+      "community": 4,
+      "norm_label": "z()"
+    },
+    {
+      "label": "G",
+      "file_type": "code",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "id": "public_workbox_f1770938_g",
+      "community": 0,
+      "norm_label": "g"
+    },
+    {
+      "label": ".constructor()",
+      "file_type": "code",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "id": "public_workbox_f1770938_g_constructor",
+      "community": 0,
+      "norm_label": ".constructor()"
+    },
+    {
+      "label": "X()",
+      "file_type": "code",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "id": "public_workbox_f1770938_x",
+      "community": 0,
+      "norm_label": "x()"
+    },
+    {
+      "label": ".U()",
+      "file_type": "code",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "id": "public_workbox_f1770938_y_u",
+      "community": 1,
+      "norm_label": ".u()"
+    },
+    {
+      "label": ".K()",
+      "file_type": "code",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "id": "public_workbox_f1770938_y_k",
+      "community": 1,
+      "norm_label": ".k()"
+    },
+    {
+      "label": ".S()",
+      "file_type": "code",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "id": "public_workbox_f1770938_y_s",
+      "community": 1,
+      "norm_label": ".s()"
+    },
+    {
+      "label": ".A()",
+      "file_type": "code",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "id": "public_workbox_f1770938_y_a",
+      "community": 1,
+      "norm_label": ".a()"
+    },
+    {
+      "label": ".constructor()",
+      "file_type": "code",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "id": "public_workbox_f1770938_z_constructor",
+      "community": 0,
+      "norm_label": ".constructor()"
+    },
+    {
+      "label": ".strategy()",
+      "file_type": "code",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "id": "public_workbox_f1770938_z_strategy",
+      "community": 4,
+      "norm_label": ".strategy()"
+    },
+    {
+      "label": ".precache()",
+      "file_type": "code",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "id": "public_workbox_f1770938_z_precache",
+      "community": 4,
+      "norm_label": ".precache()"
+    },
+    {
+      "label": ".addToCacheList()",
+      "file_type": "code",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "id": "public_workbox_f1770938_z_addtocachelist",
+      "community": 4,
+      "norm_label": ".addtocachelist()"
+    },
+    {
+      "label": ".install()",
+      "file_type": "code",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "id": "public_workbox_f1770938_z_install",
+      "community": 4,
+      "norm_label": ".install()"
+    },
+    {
+      "label": ".activate()",
+      "file_type": "code",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "id": "public_workbox_f1770938_z_activate",
+      "community": 4,
+      "norm_label": ".activate()"
+    },
+    {
+      "label": ".getURLsToCacheKeys()",
+      "file_type": "code",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "id": "public_workbox_f1770938_z_geturlstocachekeys",
+      "community": 4,
+      "norm_label": ".geturlstocachekeys()"
+    },
+    {
+      "label": ".getCachedURLs()",
+      "file_type": "code",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "id": "public_workbox_f1770938_z_getcachedurls",
+      "community": 4,
+      "norm_label": ".getcachedurls()"
+    },
+    {
+      "label": ".getCacheKeyForURL()",
+      "file_type": "code",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "id": "public_workbox_f1770938_z_getcachekeyforurl",
+      "community": 4,
+      "norm_label": ".getcachekeyforurl()"
+    },
+    {
+      "label": ".getIntegrityForCacheKey()",
+      "file_type": "code",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "id": "public_workbox_f1770938_z_getintegrityforcachekey",
+      "community": 4,
+      "norm_label": ".getintegrityforcachekey()"
+    },
+    {
+      "label": ".matchPrecache()",
+      "file_type": "code",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "id": "public_workbox_f1770938_z_matchprecache",
+      "community": 4,
+      "norm_label": ".matchprecache()"
+    },
+    {
+      "label": ".createHandlerBoundToURL()",
+      "file_type": "code",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "id": "public_workbox_f1770938_z_createhandlerboundtourl",
+      "community": 4,
+      "norm_label": ".createhandlerboundtourl()"
+    },
+    {
+      "label": "tt()",
+      "file_type": "code",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "id": "public_workbox_f1770938_tt",
+      "community": 0,
+      "norm_label": "tt()"
+    },
+    {
+      "label": "et",
+      "file_type": "code",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "id": "public_workbox_f1770938_et",
+      "community": 0,
+      "norm_label": "et"
+    },
+    {
+      "label": ".constructor()",
+      "file_type": "code",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "id": "public_workbox_f1770938_et_constructor",
+      "community": 0,
+      "norm_label": ".constructor()"
+    },
+    {
+      "label": "U()",
+      "file_type": "code",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "id": "public_workbox_f1770938_u",
+      "community": 1,
+      "norm_label": "u()"
+    },
+    {
+      "label": "constructor()",
+      "file_type": "code",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "id": "public_workbox_f1770938_constructor",
+      "community": 0,
+      "norm_label": "constructor()"
+    },
+    {
+      "label": "deleteCacheAndMetadata()",
+      "file_type": "code",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "id": "public_workbox_f1770938_deletecacheandmetadata",
+      "community": 0,
+      "norm_label": "deletecacheandmetadata()"
+    },
+    {
+      "label": "st()",
+      "file_type": "code",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "id": "public_workbox_f1770938_st",
+      "community": 1,
+      "norm_label": "st()"
+    },
+    {
+      "label": "sw.js",
+      "file_type": "code",
+      "source_file": "public/sw.js",
+      "source_location": "L1",
+      "id": "public_sw_js",
+      "community": 8,
+      "norm_label": "sw.js"
+    },
+    {
+      "label": "a()",
+      "file_type": "code",
+      "source_file": "public/sw.js",
+      "source_location": "L1",
+      "id": "public_sw_a",
+      "community": 8,
+      "norm_label": "a()"
+    },
+    {
+      "label": "o()",
+      "file_type": "code",
+      "source_file": "public/sw.js",
+      "source_location": "L1",
+      "id": "public_sw_o",
+      "community": 8,
+      "norm_label": "o()"
+    },
+    {
+      "label": "invoiceParser.ts",
+      "file_type": "code",
+      "source_file": "lib/invoiceParser.ts",
+      "source_location": "L1",
+      "id": "lib_invoiceparser_ts",
+      "community": 3,
+      "norm_label": "invoiceparser.ts"
+    },
+    {
+      "label": "parseInvoiceText()",
+      "file_type": "code",
+      "source_file": "lib/invoiceParser.ts",
+      "source_location": "L29",
+      "id": "lib_invoiceparser_parseinvoicetext",
+      "community": 3,
+      "norm_label": "parseinvoicetext()"
+    },
+    {
+      "label": "exportHelper.ts",
+      "file_type": "code",
+      "source_file": "lib/exportHelper.ts",
+      "source_location": "L1",
+      "id": "lib_exporthelper_ts",
+      "community": 3,
+      "norm_label": "exporthelper.ts"
+    },
+    {
+      "label": "exportInvoiceData()",
+      "file_type": "code",
+      "source_file": "lib/exportHelper.ts",
+      "source_location": "L5",
+      "id": "lib_exporthelper_exportinvoicedata",
+      "community": 3,
+      "norm_label": "exportinvoicedata()"
+    },
+    {
+      "label": "ocrProcessor.ts",
+      "file_type": "code",
+      "source_file": "lib/ocrProcessor.ts",
+      "source_location": "L1",
+      "id": "lib_ocrprocessor_ts",
+      "community": 3,
+      "norm_label": "ocrprocessor.ts"
+    },
+    {
+      "label": "processFileForOcr()",
+      "file_type": "code",
+      "source_file": "lib/ocrProcessor.ts",
+      "source_location": "L3",
+      "id": "lib_ocrprocessor_processfileforocr",
+      "community": 3,
+      "norm_label": "processfileforocr()"
+    },
+    {
+      "label": "convertPdfToCanvases()",
+      "file_type": "code",
+      "source_file": "lib/ocrProcessor.ts",
+      "source_location": "L20",
+      "id": "lib_ocrprocessor_convertpdftocanvases",
+      "community": 3,
+      "norm_label": "convertpdftocanvases()"
+    },
+    {
+      "label": "convertImageToCanvas()",
+      "file_type": "code",
+      "source_file": "lib/ocrProcessor.ts",
+      "source_location": "L57",
+      "id": "lib_ocrprocessor_convertimagetocanvas",
+      "community": 3,
+      "norm_label": "convertimagetocanvas()"
+    },
+    {
+      "label": "performOcr()",
+      "file_type": "code",
+      "source_file": "lib/ocrProcessor.ts",
+      "source_location": "L73",
+      "id": "lib_ocrprocessor_performocr",
+      "community": 3,
+      "norm_label": "performocr()"
+    },
+    {
+      "label": "r()",
+      "file_type": "code",
+      "source_file": "public/sw.js",
+      "source_location": "L1",
+      "community": 8,
+      "norm_label": "r()",
+      "id": "public_sw_r"
+    }
+  ],
+  "links": [
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/layout.tsx",
+      "source_location": "L23",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_layout_tsx",
+      "target": "app_layout_rootlayout"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "app/page.tsx",
+      "source_location": "L10",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_page_tsx",
+      "target": "lib_ocrprocessor_processfileforocr"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "app/page.tsx",
+      "source_location": "L11",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_page_tsx",
+      "target": "lib_invoiceparser_parseinvoicetext"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "app/page.tsx",
+      "source_location": "L12",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_page_tsx",
+      "target": "lib_exporthelper_exportinvoicedata"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/page.tsx",
+      "source_location": "L35",
+      "weight": 1.0,
+      "source": "app_page_tsx",
+      "target": "app_page_flatteninvoicedata",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/page.tsx",
+      "source_location": "L25",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_page_tsx",
+      "target": "app_page_handlekeydown"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/page.tsx",
+      "source_location": "L38",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_page_tsx",
+      "target": "app_page_handlefileselect"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/page.tsx",
+      "source_location": "L60",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_page_tsx",
+      "target": "app_page_handleexport"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/page.tsx",
+      "source_location": "L71",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_page_tsx",
+      "target": "app_page_handlereset"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "app/page.tsx",
+      "source_location": "L77",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_page_tsx",
+      "target": "app_page_clearall"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "app/page.tsx",
+      "source_location": "L118",
+      "weight": 1.0,
+      "source": "app_page_handlefileselect",
+      "target": "app_page_flatteninvoicedata",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "app/page.tsx",
+      "source_location": "L29",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "app_page_handlekeydown",
+      "target": "app_page_handleexport"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "app/page.tsx",
+      "source_location": "L47",
+      "weight": 1.0,
+      "source": "app_page_handlefileselect",
+      "target": "lib_ocrprocessor_processfileforocr"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "app/page.tsx",
+      "source_location": "L48",
+      "weight": 1.0,
+      "source": "app_page_handlefileselect",
+      "target": "lib_invoiceparser_parseinvoicetext"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "app/page.tsx",
+      "source_location": "L63",
+      "weight": 1.0,
+      "source": "app_page_handleexport",
+      "target": "lib_exporthelper_exportinvoicedata"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "components/DropZone.tsx",
+      "source_location": "L37",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_dropzone_tsx",
+      "target": "components_dropzone_handlecamerascan"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "components/DropZone.tsx",
+      "source_location": "L48",
+      "weight": 1.0,
+      "source": "components_dropzone_handlecamerascan",
+      "target": "public_workbox_f1770938_v_fetch"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "components/ExportBar.tsx",
+      "source_location": "L11",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_exportbar_tsx",
+      "target": "components_exportbar_exportbar"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "components/LineItemsTable.tsx",
+      "source_location": "L27",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_lineitemstable_tsx",
+      "target": "components_lineitemstable_updatedata"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "components/LineItemsTable.tsx",
+      "source_location": "L38",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_lineitemstable_tsx",
+      "target": "components_lineitemstable_addrow"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "components/LineItemsTable.tsx",
+      "source_location": "L45",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_lineitemstable_tsx",
+      "target": "components_lineitemstable_deleterow"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "components/OfflineBanner.tsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_offlinebanner_tsx",
+      "target": "components_offlinebanner_offlinebanner"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "components/InvoiceEditTable.tsx",
+      "source_location": "L52",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_invoiceedittable_tsx",
+      "target": "components_invoiceedittable_updatefield"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "components/OcrProgress.tsx",
+      "source_location": "L8",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "components_ocrprogress_tsx",
+      "target": "components_ocrprogress_ocrprogress"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "components/FinalOutputGrid.tsx",
+      "source_location": "L38",
+      "weight": 1.0,
+      "source": "components_finaloutputgrid_tsx",
+      "target": "components_finaloutputgrid_handlecellchange",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "components/FinalOutputGrid.tsx",
+      "source_location": "L53",
+      "weight": 1.0,
+      "source": "components_finaloutputgrid_tsx",
+      "target": "components_finaloutputgrid_addrow",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "components/FinalOutputGrid.tsx",
+      "source_location": "L66",
+      "weight": 1.0,
+      "source": "components_finaloutputgrid_tsx",
+      "target": "components_finaloutputgrid_deleterow",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "components/FinalOutputGrid.tsx",
+      "source_location": "L80",
+      "weight": 1.0,
+      "source": "components_finaloutputgrid_tsx",
+      "target": "components_finaloutputgrid_addcolumn",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "components/FinalOutputGrid.tsx",
+      "source_location": "L99",
+      "weight": 1.0,
+      "source": "components_finaloutputgrid_tsx",
+      "target": "components_finaloutputgrid_deletecolumn",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_js",
+      "target": "public_workbox_f1770938_e"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_js",
+      "target": "public_workbox_f1770938_s"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_js",
+      "target": "public_workbox_f1770938_n"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_js",
+      "target": "public_workbox_f1770938_r"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_js",
+      "target": "public_workbox_f1770938_i"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_js",
+      "target": "public_workbox_f1770938_a"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_js",
+      "target": "public_workbox_f1770938_c"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_js",
+      "target": "public_workbox_f1770938_h"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_js",
+      "target": "public_workbox_f1770938_f"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_js",
+      "target": "public_workbox_f1770938_w"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_js",
+      "target": "public_workbox_f1770938_d"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_js",
+      "target": "public_workbox_f1770938_p"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_js",
+      "target": "public_workbox_f1770938_y"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_js",
+      "target": "public_workbox_f1770938_m"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_js",
+      "target": "public_workbox_f1770938_v"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_js",
+      "target": "public_workbox_f1770938_b"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_js",
+      "target": "public_workbox_f1770938_q"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_js",
+      "target": "public_workbox_f1770938_o"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_js",
+      "target": "public_workbox_f1770938_t"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_js",
+      "target": "public_workbox_f1770938_k"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_js",
+      "target": "public_workbox_f1770938_j"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_js",
+      "target": "public_workbox_f1770938"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_js",
+      "target": "public_workbox_f1770938_z"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_js",
+      "target": "public_workbox_f1770938_g"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_js",
+      "target": "public_workbox_f1770938_x"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_js",
+      "target": "public_workbox_f1770938_tt"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_js",
+      "target": "public_workbox_f1770938_et"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_js",
+      "target": "public_workbox_f1770938_u"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_js",
+      "target": "public_workbox_f1770938_constructor"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_js",
+      "target": "public_workbox_f1770938_deletecacheandmetadata"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_js",
+      "target": "public_workbox_f1770938_st"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_s_constructor",
+      "target": "public_workbox_f1770938_e"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938",
+      "target": "public_workbox_f1770938_e"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_x",
+      "target": "public_workbox_f1770938_e"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_s",
+      "target": "public_workbox_f1770938_s_constructor"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_r",
+      "target": "public_workbox_f1770938_r_constructor"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_r",
+      "target": "public_workbox_f1770938_r_setcatchhandler"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_r",
+      "target": "public_workbox_f1770938_r_handle"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_r",
+      "target": "public_workbox_f1770938_r_handleall"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_r",
+      "target": "public_workbox_f1770938_r_q"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_r",
+      "target": "public_workbox_f1770938_r_d"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_r_constructor",
+      "target": "public_workbox_f1770938_a_n"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_r_constructor",
+      "target": "public_workbox_f1770938_r_d"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_r_setcatchhandler",
+      "target": "public_workbox_f1770938_a_n"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_i",
+      "target": "public_workbox_f1770938_i_constructor"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_a",
+      "target": "public_workbox_f1770938_a_constructor"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_a",
+      "target": "public_workbox_f1770938_a_routes"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_a",
+      "target": "public_workbox_f1770938_a_addfetchlistener"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_a",
+      "target": "public_workbox_f1770938_a_addcachelistener"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_a",
+      "target": "public_workbox_f1770938_a_handlerequest"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_a",
+      "target": "public_workbox_f1770938_a_findmatchingroute"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_a",
+      "target": "public_workbox_f1770938_a_setdefaulthandler"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_a",
+      "target": "public_workbox_f1770938_a_setcatchhandler"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_a",
+      "target": "public_workbox_f1770938_a_registerroute"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_a",
+      "target": "public_workbox_f1770938_a_unregisterroute"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_a",
+      "target": "public_workbox_f1770938_a_i"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_a",
+      "target": "public_workbox_f1770938_a_c"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_a",
+      "target": "public_workbox_f1770938_a_settimestamp"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_a",
+      "target": "public_workbox_f1770938_a_gettimestamp"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_a",
+      "target": "public_workbox_f1770938_a_expireentries"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_a",
+      "target": "public_workbox_f1770938_a_n"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_a",
+      "target": "public_workbox_f1770938_a_getdb"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_c",
+      "target": "public_workbox_f1770938_a_addfetchlistener"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_c",
+      "target": "public_workbox_f1770938_a_addcachelistener"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_a_handlerequest",
+      "target": "public_workbox_f1770938_a_findmatchingroute"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_a_handlerequest",
+      "target": "public_workbox_f1770938_r_handle"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_a_setdefaulthandler",
+      "target": "public_workbox_f1770938_a_n"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_a_setcatchhandler",
+      "target": "public_workbox_f1770938_a_n"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_h",
+      "target": "public_workbox_f1770938_a_registerroute"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_h",
+      "target": "public_workbox_f1770938_a_c"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_f",
+      "target": "public_workbox_f1770938_f_constructor"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_f",
+      "target": "public_workbox_f1770938_f_expireentries"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_f",
+      "target": "public_workbox_f1770938_f_updatetimestamp"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_f",
+      "target": "public_workbox_f1770938_f_isurlexpired"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_f",
+      "target": "public_workbox_f1770938_f_delete"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_w",
+      "target": "public_workbox_f1770938_f"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_d",
+      "target": "public_workbox_f1770938_f"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_y_constructor",
+      "target": "public_workbox_f1770938_w"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_z_constructor",
+      "target": "public_workbox_f1770938_w"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_p",
+      "target": "public_workbox_f1770938_f_delete"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_v_cacheput",
+      "target": "public_workbox_f1770938_p"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_y",
+      "target": "public_workbox_f1770938_y_constructor"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_y",
+      "target": "public_workbox_f1770938_y_u"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_y",
+      "target": "public_workbox_f1770938_y_k"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_y",
+      "target": "public_workbox_f1770938_y_s"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_y",
+      "target": "public_workbox_f1770938_y_a"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_v_fetch",
+      "target": "public_workbox_f1770938_m"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_v_cachematch",
+      "target": "public_workbox_f1770938_m"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_v_cacheput",
+      "target": "public_workbox_f1770938_m"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_v_getcachekey",
+      "target": "public_workbox_f1770938_m"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_v",
+      "target": "public_workbox_f1770938_v_constructor"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_v",
+      "target": "public_workbox_f1770938_v_fetch"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_v",
+      "target": "public_workbox_f1770938_v_fetchandcacheput"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_v",
+      "target": "public_workbox_f1770938_v_cachematch"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_v",
+      "target": "public_workbox_f1770938_v_cacheput"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_v",
+      "target": "public_workbox_f1770938_v_getcachekey"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_v",
+      "target": "public_workbox_f1770938_v_hascallback"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_v",
+      "target": "public_workbox_f1770938_v_runcallbacks"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_v",
+      "target": "public_workbox_f1770938_v_iteratecallbacks"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_v",
+      "target": "public_workbox_f1770938_v_waituntil"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_v",
+      "target": "public_workbox_f1770938_v_donewaiting"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_v",
+      "target": "public_workbox_f1770938_v_destroy"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_v",
+      "target": "public_workbox_f1770938_v_r"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_v",
+      "target": "public_workbox_f1770938_z"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_v_constructor",
+      "target": "public_workbox_f1770938_v_waituntil"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_v_fetch",
+      "target": "public_workbox_f1770938_v_hascallback"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_v_fetch",
+      "target": "public_workbox_f1770938_v_iteratecallbacks"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_v_fetch",
+      "target": "public_workbox_f1770938_t"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_y_s",
+      "target": "public_workbox_f1770938_v_fetch"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_v_fetch",
+      "target": "public_workbox_f1770938_v_runcallbacks"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_v_fetchandcacheput",
+      "target": "public_workbox_f1770938_v_fetch"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_y_k",
+      "target": "public_workbox_f1770938_v_fetch"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_v_fetchandcacheput",
+      "target": "public_workbox_f1770938_v_waituntil"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_v_fetchandcacheput",
+      "target": "public_workbox_f1770938_v_cacheput"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_u",
+      "target": "public_workbox_f1770938_v_fetchandcacheput"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_st",
+      "target": "public_workbox_f1770938_v_fetchandcacheput"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_v_cachematch",
+      "target": "public_workbox_f1770938_v_getcachekey"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_v_cachematch",
+      "target": "public_workbox_f1770938_v_iteratecallbacks"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_v_cachematch",
+      "target": "public_workbox_f1770938_t"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_y_u",
+      "target": "public_workbox_f1770938_v_cachematch"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_u",
+      "target": "public_workbox_f1770938_v_cachematch"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_st",
+      "target": "public_workbox_f1770938_v_cachematch"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_v_cacheput",
+      "target": "public_workbox_f1770938_v_getcachekey"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_v_cacheput",
+      "target": "public_workbox_f1770938_v_r"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_v_cacheput",
+      "target": "public_workbox_f1770938_v_hascallback"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_v_cacheput",
+      "target": "public_workbox_f1770938_t"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_v_cacheput",
+      "target": "public_workbox_f1770938_v_iteratecallbacks"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_y_k",
+      "target": "public_workbox_f1770938_v_cacheput"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_y_s",
+      "target": "public_workbox_f1770938_v_cacheput"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_v_getcachekey",
+      "target": "public_workbox_f1770938_v_iteratecallbacks"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_v_getcachekey",
+      "target": "public_workbox_f1770938_t"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_v_runcallbacks",
+      "target": "public_workbox_f1770938_v_iteratecallbacks"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_v_runcallbacks",
+      "target": "public_workbox_f1770938_y_s"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_r_q",
+      "target": "public_workbox_f1770938_v_runcallbacks"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_r_d",
+      "target": "public_workbox_f1770938_v_runcallbacks"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_v_r",
+      "target": "public_workbox_f1770938_v_iteratecallbacks"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_r_q",
+      "target": "public_workbox_f1770938_v_iteratecallbacks"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938",
+      "target": "public_workbox_f1770938_v_waituntil"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_u",
+      "target": "public_workbox_f1770938_v_waituntil"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_r_d",
+      "target": "public_workbox_f1770938_v_donewaiting"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_r_d",
+      "target": "public_workbox_f1770938_v_destroy"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_v_r",
+      "target": "public_workbox_f1770938_t"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_r_handle",
+      "target": "public_workbox_f1770938_r_handleall"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_r_handleall",
+      "target": "public_workbox_f1770938_q"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_r_handleall",
+      "target": "public_workbox_f1770938_r_d"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_r_q",
+      "target": "public_workbox_f1770938_u"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_r_q",
+      "target": "public_workbox_f1770938_a_i"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_r_q",
+      "target": "public_workbox_f1770938_y_s"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_j",
+      "target": "public_workbox_f1770938_r_d"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_o",
+      "target": "public_workbox_f1770938_b"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_f_expireentries",
+      "target": "public_workbox_f1770938_b"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_o",
+      "target": "public_workbox_f1770938_y_k"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_t",
+      "target": "public_workbox_f1770938_o"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_k",
+      "target": "public_workbox_f1770938_t"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_a_c",
+      "target": "public_workbox_f1770938_a_i"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_a_c",
+      "target": "public_workbox_f1770938_y_k"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_a_settimestamp",
+      "target": "public_workbox_f1770938_y_k"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_a_settimestamp",
+      "target": "public_workbox_f1770938_a_n"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_a_settimestamp",
+      "target": "public_workbox_f1770938_a_getdb"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_f_updatetimestamp",
+      "target": "public_workbox_f1770938_a_settimestamp"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_a_gettimestamp",
+      "target": "public_workbox_f1770938_a_getdb"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_a_gettimestamp",
+      "target": "public_workbox_f1770938_a_n"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_f_isurlexpired",
+      "target": "public_workbox_f1770938_a_gettimestamp"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_a_expireentries",
+      "target": "public_workbox_f1770938_a_getdb"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_a_expireentries",
+      "target": "public_workbox_f1770938_f_delete"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_a_n",
+      "target": "public_workbox_f1770938_y_k"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_a_getdb",
+      "target": "public_workbox_f1770938_y_k"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_f_delete",
+      "target": "public_workbox_f1770938_f_expireentries"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_deletecacheandmetadata",
+      "target": "public_workbox_f1770938_f_delete"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_z_install",
+      "target": "public_workbox_f1770938"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_z_activate",
+      "target": "public_workbox_f1770938"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_z",
+      "target": "public_workbox_f1770938_z_constructor"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_z",
+      "target": "public_workbox_f1770938_z_strategy"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_z",
+      "target": "public_workbox_f1770938_z_precache"
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "context": "call",
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_z_addtocachelist",
+      "target": "public_workbox_f1770938_z"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_z",
+      "target": "public_workbox_f1770938_z_install"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_z",
+      "target": "public_workbox_f1770938_z_activate"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_z",
+      "target": "public_workbox_f1770938_z_geturlstocachekeys"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_z",
+      "target": "public_workbox_f1770938_z_getcachedurls"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_z",
+      "target": "public_workbox_f1770938_z_getcachekeyforurl"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_z",
+      "target": "public_workbox_f1770938_z_getintegrityforcachekey"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_z",
+      "target": "public_workbox_f1770938_z_matchprecache"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_z",
+      "target": "public_workbox_f1770938_z_createhandlerboundtourl"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_g",
+      "target": "public_workbox_f1770938_g_constructor"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_y_u",
+      "target": "public_workbox_f1770938_y_s"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_y_u",
+      "target": "public_workbox_f1770938_y_k"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_y_k",
+      "target": "public_workbox_f1770938_y_a"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_y_s",
+      "target": "public_workbox_f1770938_y_a"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_z_precache",
+      "target": "public_workbox_f1770938_z_addtocachelist"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_z_matchprecache",
+      "target": "public_workbox_f1770938_z_getcachekeyforurl"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_z_createhandlerboundtourl",
+      "target": "public_workbox_f1770938_z_getcachekeyforurl"
+    },
+    {
+      "relation": "method",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_et",
+      "target": "public_workbox_f1770938_et_constructor"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_u",
+      "target": "public_workbox_f1770938_et"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "public/workbox-f1770938.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_workbox_f1770938_u",
+      "target": "public_workbox_f1770938_st"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "public/sw.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_sw_js",
+      "target": "public_sw_a"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "public/sw.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "public_sw_js",
+      "target": "public_sw_o",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "public/sw.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_sw_js",
+      "target": "public_sw_r"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "public/sw.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "source": "public_sw_o",
+      "target": "public_sw_a",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "public/sw.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "public_sw_r",
+      "target": "public_sw_a"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "lib/invoiceParser.ts",
+      "source_location": "L25",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "lib_invoiceparser_ts",
+      "target": "lib_invoiceparser_parseinvoicetext"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "lib/exportHelper.ts",
+      "source_location": "L6",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "lib_exporthelper_ts",
+      "target": "lib_exporthelper_exportinvoicedata"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "lib/ocrProcessor.ts",
+      "source_location": "L3",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "lib_ocrprocessor_ts",
+      "target": "lib_ocrprocessor_processfileforocr"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "lib/ocrProcessor.ts",
+      "source_location": "L20",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "lib_ocrprocessor_ts",
+      "target": "lib_ocrprocessor_convertpdftocanvases"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "lib/ocrProcessor.ts",
+      "source_location": "L57",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "lib_ocrprocessor_ts",
+      "target": "lib_ocrprocessor_convertimagetocanvas"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "lib/ocrProcessor.ts",
+      "source_location": "L73",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "lib_ocrprocessor_ts",
+      "target": "lib_ocrprocessor_performocr"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "lib/ocrProcessor.ts",
+      "source_location": "L11",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "lib_ocrprocessor_processfileforocr",
+      "target": "lib_ocrprocessor_convertpdftocanvases"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "lib/ocrProcessor.ts",
+      "source_location": "L13",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "lib_ocrprocessor_processfileforocr",
+      "target": "lib_ocrprocessor_convertimagetocanvas"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "lib/ocrProcessor.ts",
+      "source_location": "L17",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "lib_ocrprocessor_processfileforocr",
+      "target": "lib_ocrprocessor_performocr"
+    }
+  ],
+  "hyperedges": [],
+  "built_at_commit": "83a441a3717a6fc61fb770f25b3ea3e30b6c788c"
+}
